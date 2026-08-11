@@ -32,12 +32,6 @@ Retail businesses generate huge volumes of transactional data daily. Manually an
 
 ---
 
-## 📸 Preview
-
-*Dashboard Preview*
-
----
-
 ## Key Performance Indicators
 
 | KPI | Value |
@@ -110,7 +104,7 @@ Real-Mart-Sales-Analysis-Dashboard/
 Sales forecasting · customer segmentation · profit margin analysis · regional performance comparison · inventory optimization · executive summary dashboard
 
 ---
-
+## 📸 Preview
 <p align="center"><i>Built with Microsoft Excel</i></p>
 <img width="1194" height="685" alt="Dashboard" src="https://github.com/user-attachments/assets/4f13f864-c5fa-4724-b509-1a08bd5ea9df" />
 
